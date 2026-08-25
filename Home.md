@@ -1,4 +1,4 @@
-# Nessu's Tavern
+# Xenia Nessuvia
 
 A character app that runs in the browser. Chat with character cards, write longer stories, and host
 a session guests join from a link. Everything is stored in your browser and there are no accounts.
