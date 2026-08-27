@@ -2,16 +2,20 @@
 
 **Features**
 - [[Chat]]
-- [[Write]]
-- [[Ask]]
 - [[Characters]]
 - [[Personas]]
 - [[Prompts]]
+- [[Write]]
+- [[Ask]]
+- [[Multiplayer]]
 - [[Appearance]]
 - [[Settings]]
-- [[Multiplayer]]
-- [[Body Map|Body-Map]]
-- [[Grammar Hammer|Grammar-Hammer]]
+
+**Reference**
+- [[Prompt tokens|Prompt-tokens]]
+- [[Slash commands|Slash-commands]]
+- [[Samplers]]
+- [[Backup and restore|Backup-and-restore]]
 
 **Guides**
 - [[Self-hosted relay|Self-hosted-relay]]
